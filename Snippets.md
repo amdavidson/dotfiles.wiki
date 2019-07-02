@@ -1,5 +1,3 @@
-# Snippets
-
 Various snippets to do various tasks around a computer
 
 ## Sys Admin
